@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator Sederhana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="container">
+    <header>
+      <h1>Kalkulator Sederhana</h1>
+      <p class="subtitle">Penjumlahan, pengurangan, perkalian, dan pembagian.</p>
+    </header>
+
+    <section class="panel calculator" aria-label="Kalkulator">
+      <div class="display" aria-live="polite">
+        <div id="ekspresi" class="display-expression"></div>
+        <div id="layar" class="display-value">0</div>
+      </div>
+
+      <div class="keypad" role="group" aria-label="Tombol Kalkulator">
+        <button type="button" class="btn-control span-2" data-action="clear" aria-label="Bersihkan semua">C</button>
+        <button type="button" class="btn-control" data-action="backspace" aria-label="Hapus satu digit">⌫</button>
+        <button type="button" class="btn-operator" data-op="bagi" aria-label="Bagi">÷</button>
+
+        <button type="button" data-digit="7">7</button>
+        <button type="button" data-digit="8">8</button>
+        <button type="button" data-digit="9">9</button>
+        <button type="button" class="btn-operator" data-op="kali" aria-label="Kali">×</button>
+
+        <button type="button" data-digit="4">4</button>
+        <button type="button" data-digit="5">5</button>
+        <button type="button" data-digit="6">6</button>
+        <button type="button" class="btn-operator" data-op="kurang" aria-label="Kurang">−</button>
+
+        <button type="button" data-digit="1">1</button>
+        <button type="button" data-digit="2">2</button>
+        <button type="button" data-digit="3">3</button>
+        <button type="button" class="btn-operator" data-op="tambah" aria-label="Tambah">+</button>
+
+        <button type="button" class="span-2" data-digit="0">0</button>
+        <button type="button" data-action="decimal" aria-label="Titik desimal">.</button>
+        <button type="button" class="btn-equals" data-action="equals" aria-label="Sama dengan">=</button>
+      </div>
+    </section>
+
+    <section class="panel" aria-label="Riwayat Perhitungan">
+      <div class="history-header">
+        <h2>Riwayat</h2>
+        <button type="button" id="btn-hapus-riwayat" class="btn-secondary btn-small">Hapus Semua</button>
+      </div>
+      <ul id="daftar-riwayat" class="history-list"></ul>
+      <p id="riwayat-kosong" class="empty-note">Belum ada riwayat perhitungan.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
